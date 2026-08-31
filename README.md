@@ -25,7 +25,7 @@
 
 - React + TypeScript
 - 보호자 웹페이지 UI 개발
-- FastAPI API 연동
+- REST API 연동 (FastAPI 백엔드)
 - 일기 및 위험도 분석 화면 구현
 
 ### 🌀 스마트 추적 선풍기
