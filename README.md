@@ -1,6 +1,6 @@
 # 안녕하세요 👋
 
-React와 TypeScript를 활용한 웹 개발 및 AI·IoT 기반 팀 프로젝트를 경험했습니다.
+React와 TypeScript를 활용한 웹 개발 및 AI·IoT 기반 팀 프로젝트를 경험했습니다.<br>
 프로젝트에서 담당한 개발 내용과 학습 과정을 기록하고 있습니다.
 
 ## 💻 Tech Stack
